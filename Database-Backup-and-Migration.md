@@ -1,20 +1,20 @@
 Database Backup and Migration Documentation
 ===========================================
 
-This document explains in detail how our project handles the MongoDB database backup and migration process. It covers both the steps needed to run the database via Docker and how we back up the data into our GitHub repository using the `backup_to_github.sh` script. This ensures that all team members work with the same data set and can restore backups on any local machine.
+This document explains the MongoDB database backup and migration process. both the steps needed to run the database via Docker and how to back up the data into the GitHub repository using the `backup_to_github.sh` script. This ensures that all team members work with the same data set and can restore backups on any local machine.
 
 * * *
 
 Overview
 --------
 
-Our project uses Docker to run a local MongoDB instance, allowing for consistent development environments. To keep our data in sync across different machines, we use an automated backup process that:
+Our project uses Docker to run a MongoDB local instance, allowing for consistent development environments. To keep our data in sync across different machines, we use an automated backup process that:
 
 *   Dumps the MongoDB data using `mongodump`
 *   Archives the backup into a timestamped file
 *   Commits and pushes the backup file to the `LocalDev` branch on GitHub
 
-This process allows any team member to pull the latest backup from GitHub and restore it on their local machine using `mongorestore`.
+This process allows any team member to pull the latest backup from GitHub and restore it using `mongorestore`.
 
 * * *
 
@@ -25,13 +25,7 @@ Running the Database
 
 Our project uses Docker Compose to start a MongoDB container. The configuration is defined in our `docker-compose.yml` file. To run the database, execute the following command from the repository root:
 
-    docker-compose up -d
-
-**What Happens Here:**
-
-*   **Docker Compose:** Reads the `docker-compose.yml` file.
-*   **MongoDB Container:** Launches a MongoDB container named `mongo_container` (as defined in the configuration).
-*   **Detached Mode:** The `-d` flag ensures that the container runs in the background, allowing you to continue using the terminal.
+    docker compose up -d
 
 This setup guarantees that MongoDB is running on your local machine and is accessible at `localhost:27017`.
 
