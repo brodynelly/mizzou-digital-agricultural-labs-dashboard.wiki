@@ -36,14 +36,14 @@ Backing Up the Database
 
 ### Backup Process Overview
 
-We have created an automated script called `backup_to_github.sh` that manages the backup process. The script performs the following steps:
+There is an automated script called `backup_to_github.sh` that manages the backup process. The script performs the following steps:
 
 1.  **Database Dump:**
     *   The script uses `docker exec` to run `mongodump` inside the `mongo_container`. This command exports the current state of the database into a directory (e.g., `/data/backup` inside the container).
 2.  **Copying the Backup to the Host:**
     *   Using `docker cp`, the script copies the backup data from the container to a specified backup directory on the host machine (e.g., `./backup`).
 3.  **Archiving the Backup:**
-    *   The backup directory is compressed into a timestamped tarball (`mongo-backup-YYYYMMDDHHMMSS.tar.gz`). This naming convention allows you to keep multiple backups and easily identify when each backup was made.
+    *   The backup directory is compressed into a timestamped (`mongo-backup-YYYYMMDDHHMMSS.tar.gz`). This naming convention allows to keep multiple backups and easily identify when each backup was made.
 4.  **Committing to GitHub:**
     *   The script switches to the `LocalDev` branch and commits the newly created backup archive.
     *   It then pushes the commit to the remote GitHub repository, making the backup accessible to all team members.
