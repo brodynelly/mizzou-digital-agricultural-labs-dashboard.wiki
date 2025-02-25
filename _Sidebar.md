@@ -1,9 +1,9 @@
 * [Home](Home)
-* **Database Architecture**
-  * [Database Tables Setup](Database-Tables-Setup)
-    * [Schema Overview](Database-Tables-Setup#schema-overview)
-    * [Table Relationships](Database-Tables-Setup#table-relationships)
-    * [Data Migration & Backup](Database-Tables-Setup#data-migration--backup)
+* **Database Backup and Migration**
+  * [Overview](Database-Backup-and-Migration)
+    * [Running The Database](Database-Backup-and-Migration#running-the-database)
+    * [Backing Up the Database](Database-Backup-and-Migration#backing-up-the-database)
+    * [Step By Step Execution](Database-Backup-and-Migration#step-by-step-execution-of-mongo-db-databas)
 * **GitHub Repository Navigation**
   * [Repository Structure](Repository-Structure)
     * [Backend Repositories](Repository-Structure#backend-repositories)
