@@ -1,5 +1,3 @@
- Database Backup and Migration Documentation body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; background-color: #f9f9f9; } h1, h2, h3 { color: #333; } pre { background-color: #f4f4f4; padding: 10px; border: 1px solid #ddd; overflow-x: auto; } code { font-family: Consolas, monospace; } ul, ol { margin-left: 20px; } hr { border: 0; border-top: 1px solid #ccc; margin: 20px 0; } .note { background-color: #eef; padding: 10px; border-left: 4px solid #99f; margin-bottom: 20px; }
-
 Database Backup and Migration Documentation
 ===========================================
 
