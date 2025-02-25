@@ -1,4 +1,4 @@
-Pig Farm Management Git Navigation Documentation
+Git Navigation Documentation
 ====================================================
 
 This document is designed to guide team members—especially beginners—through setting up the project locally, contributing to the codebase, and understanding how our development workflow and deployment process work. Follow these detailed steps to get started and collaborate effectively.
