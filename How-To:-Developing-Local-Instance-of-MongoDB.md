@@ -1,4 +1,4 @@
-# Project Documentation: Dockerized MongoDB for Development & Production
+# MongoDB wrapped in Docker Image for Development & Production
 
 ## Table of Contents
 
