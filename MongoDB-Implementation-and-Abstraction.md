@@ -1,5 +1,3 @@
-A Comprehensive Guide for the Pig Farm Management System
---------------------------------------------------------
 
 Abstract
 --------
