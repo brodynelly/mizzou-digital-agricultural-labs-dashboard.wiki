@@ -12,6 +12,7 @@ The PAAL Web Application is a robust and scalable solution designed to collect a
 >thereby providing flexible management of livestock.
 
 **The structure of our database is further constrained by these params:**
+
 Each barn is tied to an owner, and while the structure of barns and stalls is relatively static, the pigs’ positions are dynamic. For every pig, we collect extensive time series data on various health and behavioral metrics. These include health status (with states such as "at risk," "healthy," "critical," and "no movement"), fertility (with states such as "in heat," "Pre-Heat," "Open," and "ready to breed"), heat status (such as "open," "bred," "pregnant," "farrowing," and "weaning"), posture (rated on a scale from 1 to 5), body condition score (BCS), vulva swelling, and breath rate.
 
 Every change in these metrics is recorded in a time series so that the history of a pig’s condition can be analyzed. This documentation describes the MongoDB database design that accommodates these requirements, details the data model for farms, barns, stalls, and pigs, and explains the rationale behind using separate time series collections for dynamic pig data.
