@@ -23,8 +23,7 @@ In addition, the document includes visual illustrations that depict the hierarch
 
 Introduction
 ------------
-
-Modern farm management has evolved far beyond traditional practices; it now incorporates advanced data collection, real-time analytics, and automated monitoring to optimize livestock health and productivity. The Pig Farm Management System represents a state-of-the-art solution that leverages MongoDB to store and manage a vast array of data points.
+The PAALabs Research relates to an innovative and creative solution to assist farmers in creating a management system to better understand their livestock from Ai Trained Models. IoT devices collect agricultural related data that is fed to Ai models that were trained by PhD students @ PAALabs. The system to display this data leverages MongoDB to store and manage a vast array of data points and time series. 
 
 In our system, the primary entities are:
 
@@ -35,7 +34,7 @@ In our system, the primary entities are:
 
 The design of the system reflects the need for flexibility in managing pigs, as they can be reallocated across barns and stalls without affecting the static structure of farms, barns, or stalls. This separation between static and dynamic data is crucial to our system’s performance and maintainability.
 
-Furthermore, the dynamic data associated with each pig—such as health, fertility, and behavioral metrics—is stored in a time series format. This allows farm managers and veterinarians to track trends, identify issues early, and make data-driven decisions regarding pig care.
+Furthermore, the dynamic data associated with each pig—such as health, fertility, and behavioral metrics—is stored in a time series format. This allows users interacting with our system to track trends, identify issues early, and make data-driven decisions regarding farm management.
 
 This document is organized into several sections. First, we provide a high-level overview of the system architecture. Next, we dive deep into the data model, explaining how each entity is structured within the MongoDB database. We then discuss the design decisions behind using separate time series collections for pig data, followed by a detailed explanation of how changes to these metrics are recorded over time. Finally, we include visual diagrams to help illustrate the system’s structure and data flow.
 
@@ -49,13 +48,7 @@ The Pig Farm Management System is designed as a modular and scalable solution us
 
 One of the core design principles of our architecture is the separation of static and dynamic data. By isolating the relatively immutable data (such as the physical layout of farms and barns) from the frequently updated pig metrics, we can optimize query performance and maintain flexibility in data management.
 
-### Visualization: System Hierarchy Diagram
 
-Farm Barn 1 Barn 2 Barn 3 Stall 1 Stall 2 Stall 3 Pig 1 Pig 2
-
-Figure 1: An illustration showing a farm with multiple barns, where each barn contains multiple stalls and each stall houses several pigs. Note that pigs can be moved across any stall, barn, or farm.
-
-The system architecture is designed to support high flexibility. Pigs are not permanently bound to a specific stall; instead, their current location is stored as a reference. This means that pigs can be dynamically reassigned without affecting the underlying static data of farms, barns, and stalls.
 
 Detailed Data Model
 -------------------
@@ -95,17 +88,7 @@ This approach has several advantages:
 *   **Real-Time Monitoring:** The system can generate live dashboards that reflect the current state as well as historical trends, which is critical for making timely decisions in a farm environment.
 *   **Scalability:** Storing time series data in separate collections ensures that write operations do not interfere with the primary pig document, and that queries remain efficient even as the volume of data increases.
 
-For example, consider the health status of a pig. As the pig’s condition changes throughout the day, each new status (e.g., from "healthy" to "at risk") is appended to the health status collection with a timestamp. This historical log can be used to generate a timeline of the pig’s health, identify periods of risk, and correlate with other events (such as environmental changes or treatments).
-
-### Visualization: Time Series Data Flow
-
-Pig Document Health Status Fertility
-
-Figure 4: A simplified diagram showing how a pig’s main document references separate time series collections for dynamic metrics.
-
-Similar diagrams can be constructed for fertility, heat status, posture, BCS, vulva swelling, and breath rate. Each of these collections operates independently, yet they are all tied back to the pig’s unique identifier, ensuring that every record is associated with the correct animal.
-
-The time series data is stored with a high level of granularity. For example, if a pig’s posture is being monitored continuously, the system may record a new posture score every few minutes. Over time, these records form a detailed timeline that can be visualized as a chart, allowing farm managers to quickly assess trends and anomalies.
+For example, consider the health status of a pig. As the pig’s condition changes throughout the day, each new status (e.g., from "healthy" to "at risk") is appended to the health status collection with a timestamp. This historical log can be used to generate a timeline of the pig’s health, identify periods of risk, and correlate with other events.
 
 System Functionality and Data Flow
 ----------------------------------
