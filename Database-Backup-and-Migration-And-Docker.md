@@ -13,6 +13,7 @@ Table of Contents
 -----------------
 
 1.  [Project Overview](#project-overview)
+2.  [Docker & MongoDB Replica Setup](#backup-migration)
 2.  [Database Backup & Migration](#backup-migration)
 3.  [Running the Application](#running-application)
 4.  [Troubleshooting and FAQ](#faq)
