@@ -1,7 +1,3 @@
-
-Pig Farm Management System
-==========================
-
 Development, Database Backup, and Migration Documentation
 ---------------------------------------------------------
 
