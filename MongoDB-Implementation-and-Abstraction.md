@@ -1,11 +1,3 @@
- Developer Architecture & Design Decisions: A Comprehensive Guide for the Pig Farm Management System body { font-family: Arial, sans-serif; line-height: 1.8; margin: 20px; background-color: #f0f2f5; color: #333; } h1, h2, h3, h4, h5 { color: #2c3e50; margin-top: 1em; } p { margin-bottom: 1em; text-align: justify; } code { font-family: monospace; background-color: #e8e8e8; padding: 2px 4px; border-radius: 4px; } pre { background: #e8e8e8; padding: 10px; border-radius: 4px; overflow-x: auto; font-family: monospace; } a { color: #0645AD; text-decoration: none; } a:hover { text-decoration: underline; } ul, ol { margin-left: 20px; } .section { background: #fff; padding: 20px; margin-bottom: 20px; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); } .visualization { margin: 20px 0; text-align: center; } .visualization pre { text-align: left; } .note { background: #f9f9f9; padding: 10px; border-left: 4px solid #2c3e50; margin: 10px 0; }
-
-Developer Architecture & Design Decisions
-=========================================
-
-A Comprehensive Guide for the Pig Farm Management System
---------------------------------------------------------
-
 Abstract
 --------
 
