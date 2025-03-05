@@ -13,13 +13,9 @@ Table of Contents
 -----------------
 
 1.  [Project Overview](#project-overview)
-2.  [System Architecture](#system-architecture)
-3.  [Local Development Environment Setup](#local-dev-setup)
-4.  [Branching and Contribution Workflow](#branching-workflow)
-5.  [Docker & MongoDB Replica Set Setup](#docker-setup)
-6.  [Database Backup & Migration](#backup-migration)
-7.  [Running the Application](#running-application)
-8.  [Troubleshooting and FAQ](#faq)
+2.  [Database Backup & Migration](#backup-migration)
+3.  [Running the Application](#running-application)
+4.  [Troubleshooting and FAQ](#faq)
 
 Project Overview
 ----------------
