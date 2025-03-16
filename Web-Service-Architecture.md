@@ -9,6 +9,10 @@ This document provides an outline of the network structure and application archi
 - **MongoDB Database**
 - **Express.js Backend**
 - **Next.js Frontend**
+
+![image](https://github.com/user-attachments/assets/87df579a-f622-4e71-8709-9248adecd986)
+
+
 ### Nginx Reverse Proxy
 - **Role**: The Nginx reverse proxy acts as a gateway to the backend services, efficiently routing incoming requests to the appropriate service.
 - **Configuration**: [Details on Nginx configuration]
