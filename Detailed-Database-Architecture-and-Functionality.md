@@ -18,3 +18,25 @@ This document provides an outline of the network structure and application archi
 - **Network Setup**: [Details on Docker network setup]
 - **Service Access**: [Details on how services are accessed]
 ## Database
+### MongoDB
+- **Setup**: MongoDB is configured with replica sets to ensure high availability.
+- **Authentication and Authorization**: [Details on security measures]
+- **Data Model**: [Details on how data is structured]
+## Backend
+### Express.js
+- **Role**: The Express.js backend handles application logic and interacts with the MongoDB database.
+- **Database Interaction**: Direct database queries are performed using Mongoose.
+- **API Endpoints**: [List of API endpoints and their functionalities]
+## Frontend
+### Next.js
+- **Features**: The Next.js frontend provides server-side rendering, API integration with the backend, and static site generation.
+- **UI Components**: [Details on user interface components]
+- **Data Fetching**: [Details on how data is fetched and rendered]
+## Deployment and Scaling
+- **Orchestration**: Docker Compose is used for orchestrating the deployment of the application components.
+- **CI/CD Pipelines**: [Description of the CI/CD process]
+## Conclusion
+This document outlines the essential components and their interactions within the application architecture. It is intended to serve as a reference for understanding system operations and facilitating maintenance and development efforts.
+
+
+
