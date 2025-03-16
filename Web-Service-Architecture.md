@@ -10,13 +10,12 @@ This document provides an outline of the network structure and application archi
 - **Express.js Backend**
 - **Next.js Frontend**
 
-![image](https://github.com/user-attachments/assets/87df579a-f622-4e71-8709-9248adecd986)
-
-
 ### Nginx Reverse Proxy
 - **Role**: The Nginx reverse proxy acts as a gateway to the backend services, efficiently routing incoming requests to the appropriate service.
 - **Configuration**: [Details on Nginx configuration]
 - **SSL/TLS**: [Details on handling secure connections]
+![image](https://github.com/user-attachments/assets/87df579a-f622-4e71-8709-9248adecd986)
+
 ### Docker Networking
 - **Purpose**: Docker networking facilitates communication between services by creating an isolated network for containers while enabling external access to the services.
 - **Network Setup**: [Details on Docker network setup]
@@ -30,6 +29,9 @@ This document provides an outline of the network structure and application archi
 - **Setup**: MongoDB is configured with replica sets to ensure high availability.
 - **Authentication and Authorization**: [Details on security measures]
 - **Data Model**: [Details on how data is structured]
+
+![image](https://github.com/user-attachments/assets/7bd120e9-01ff-447e-9fb8-6bae1076c683)
+
 ## Backend
 ### Express.js
 - **Role**: The Express.js backend handles application logic and interacts with the MongoDB database.
