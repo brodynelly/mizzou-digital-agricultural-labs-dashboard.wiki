@@ -2,7 +2,10 @@
 ## Overview
 This document provides an outline of the network structure and application architecture, detailing the components and their interactions. It serves as a guide to understanding how the various parts of the system work together to deliver the application.
 
+
 ## Network Architecture
+![diagram-export-3-16-2025-1_45_27-AM](https://github.com/user-attachments/assets/d1ce8252-e97f-458a-ac33-5aea7f920478)
+
 ### Components
 - **Docker Network**
 - **Nginx Reverse Proxy**
