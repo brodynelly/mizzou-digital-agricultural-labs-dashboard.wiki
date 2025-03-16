@@ -21,6 +21,10 @@ This document provides an outline of the network structure and application archi
 - **Purpose**: Docker networking facilitates communication between services by creating an isolated network for containers while enabling external access to the services.
 - **Network Setup**: [Details on Docker network setup]
 - **Service Access**: [Details on how services are accessed]
+
+![image](https://github.com/user-attachments/assets/5baa42a1-591c-494c-90ec-fdf7865ad5ed)
+
+
 ## Database
 ### MongoDB
 - **Setup**: MongoDB is configured with replica sets to ensure high availability.
