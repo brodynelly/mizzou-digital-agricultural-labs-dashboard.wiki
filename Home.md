@@ -16,7 +16,9 @@ This document provides an outline of the network structure and application archi
 ### Nginx Reverse Proxy
 ![image](https://github.com/user-attachments/assets/87df579a-f622-4e71-8709-9248adecd986)
 
-- **Role**: The Nginx reverse proxy acts as a gateway to the backend services, efficiently routing incoming requests to the appropriate service.
+- **Overview**: The Nginx reverse proxy acts as a gateway to the backend services, efficiently routing incoming requests to the appropriate service. This allows us to unexposed the ports on the containers housing the frontend and backend as communication will be routed over a docker network through the NGINX reverse proxy protocol. 
+- **More Information**: [Link to NGINX Config page]
+
 - **Configuration**: [Details on Nginx configuration]
 - **SSL/TLS**: [Details on handling secure connections]
 
