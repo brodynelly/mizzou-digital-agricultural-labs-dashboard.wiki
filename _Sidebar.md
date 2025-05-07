@@ -109,31 +109,6 @@ The MongoDB database includes the following main collections:
 5. Subsequent requests include the token in the Authorization header
 6. Backend verifies the token for each protected request
 
-### Data Collection Flow
-
-1. Sensors collect data from pigs and their environment
-2. Data is transmitted to the backend API
-3. Backend validates the incoming data
-4. Valid data is stored in the database
-5. Real-time processing generates insights
-6. Connected clients receive updates via Socket.IO
-
-### Farm Management Flow
-
-1. Admin creates a farm with basic information
-2. Admin adds barns to the farm
-3. Admin adds stalls to the barns
-4. Admin assigns users to the farm
-5. Users with appropriate permissions can manage the farm
-
-### Pig Management Flow
-
-1. User adds a pig to the system with basic information
-2. User assigns the pig to a specific stall
-3. System collects and processes data about the pig
-4. User can view pig details and health records
-5. User can update pig information as needed
-
 ## Getting Started
 
 For new team members, we recommend starting with the following documentation:
