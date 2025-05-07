@@ -144,6 +144,3 @@ For new team members, we recommend starting with the following documentation:
 4. **[Database Schema](./database/database-schema.md)**: To understand the data model
 5. **[Code Structure](./internal/code-structure.md)**: To understand the coding conventions
 
-## Conclusion
-
-This summary provides an overview of the PAAL system documentation. For detailed information on specific aspects of the system, please refer to the individual documentation files. If you have any questions or need further clarification, please contact the development team.
